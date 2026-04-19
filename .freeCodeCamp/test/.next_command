@@ -566,3 +566,4 @@ man sed
 __vsc_prompt_cmd_original
 echo "$(echo ' M e ' | sed -E 's/^ *| *$//g')."
 $(echo $CUSTOMER_NAME | sed -r 's/^ *| *$//g')
+./bike-shop.sh
